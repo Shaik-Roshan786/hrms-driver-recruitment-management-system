@@ -124,7 +124,7 @@ hrms-driver-recruitment/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/Shaik-Roshan786/hrms-driver-recruitment-management-system.git
 cd hrms-driver-recruitment
 ```
 
